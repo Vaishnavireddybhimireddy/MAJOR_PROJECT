@@ -1,0 +1,46 @@
+{
+  "experiment_id": "duplicate_detection_20261209_140735_cbaaa6",
+  "input_valid_images": 9690,
+  "unique_sha256_hashes": 8006,
+  "same_class_exact_duplicate_groups": 1068,
+  "cross_class_exact_conflict_groups": 104,
+  "exact_duplicate_copies_removed": 1500,
+  "cleaned_candidates_after_exact_dedup": 7902,
+  "phash_threshold": 6,
+  "near_duplicate_pairs_total": 979,
+  "near_duplicate_status_counts": {
+    "confirmed": 505,
+    "uncertain": 457,
+    "pending_cross_class_review": 17
+  },
+  "cross_class_near_duplicate_images_held": 29,
+  "final_grouped_images_count": 7873,
+  "total_connected_component_groups": 7082,
+  "multi_image_connected_groups": 632,
+  "max_connected_group_size": 16,
+  "exclusion_counts": {
+    "exact_duplicate_same_class": 1500,
+    "cross_class_exact_conflict_pending_review": 288,
+    "cross_class_near_duplicate_pending_review": 29
+  },
+  "final_class_counts": {
+    "Brown Rust": 1304,
+    "Fusarium Head Blight": 893,
+    "Healthy": 1148,
+    "Leaf Blight  Spot Blotch": 1009,
+    "Powdery Mildew": 1128,
+    "Septoria Leaf Blotch": 349,
+    "Stem Rust": 289,
+    "Wheat Blast": 310,
+    "Yellow Rust": 1443
+  },
+  "accounting_check_passed": true,
+  "artifacts": {
+    "cleaned_image_manifest": "data/manifests/cleaned_image_manifest.csv",
+    "final_grouped_manifest": "data/manifests/final_grouped_manifest.csv",
+    "excluded_images_manifest": "data/manifests/excluded_images_manifest.csv",
+    "exact_duplicates_report": "reports/exact_duplicates_report.csv",
+    "near_duplicates_report": "reports/near_duplicates_report.csv",
+    "cross_class_conflicts_report": "reports/cross_class_conflicts.csv"
+  }
+}

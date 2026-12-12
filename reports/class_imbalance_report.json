@@ -1,0 +1,41 @@
+{
+  "strategy": "inverse_frequency_weighted_crossentropy",
+  "combined_with_weighted_sampler": false,
+  "rationale": "Weighted CrossEntropyLoss alone compensates for class imbalance (~5x ratio) without duplicating minority samples via WeightedRandomSampler.",
+  "total_samples": 5511,
+  "num_classes": 9,
+  "imbalance_ratio_max_min": 5.0,
+  "class_counts": {
+    "Brown Rust": 913,
+    "Fusarium Head Blight": 626,
+    "Healthy": 803,
+    "Leaf Blight  Spot Blotch": 706,
+    "Powdery Mildew": 790,
+    "Septoria Leaf Blotch": 244,
+    "Stem Rust": 202,
+    "Wheat Blast": 217,
+    "Yellow Rust": 1010
+  },
+  "class_weights": {
+    "Brown Rust": 0.670683,
+    "Fusarium Head Blight": 0.978168,
+    "Healthy": 0.762557,
+    "Leaf Blight  Spot Blotch": 0.867328,
+    "Powdery Mildew": 0.775105,
+    "Septoria Leaf Blotch": 2.509563,
+    "Stem Rust": 3.031353,
+    "Wheat Blast": 2.821813,
+    "Yellow Rust": 0.606271
+  },
+  "weight_tensor_values": [
+    0.670683,
+    0.978168,
+    0.762557,
+    0.867328,
+    0.775105,
+    2.509563,
+    3.031353,
+    2.821813,
+    0.606271
+  ]
+}

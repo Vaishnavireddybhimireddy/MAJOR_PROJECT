@@ -1,0 +1,80 @@
+{
+  "experiment_id": "model_training_20261209_145450_2eb1cd",
+  "stage": "model_training",
+  "timestamp": "2026-12-09T14:54:50.296282+00:00",
+  "status": "completed",
+  "dataset_version": "split_v1_smoke",
+  "model_architecture": "multitask_unet",
+  "config": {
+    "arch_key": "multitask_unet",
+    "epochs": 2,
+    "batch_size": 8,
+    "num_workers": 2,
+    "lr": 0.0003,
+    "encoder_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "freeze_encoder_epochs": 1,
+    "patience": 5,
+    "seg_loss_type": "bce_dice",
+    "lambda_seg": 1.0,
+    "pretrained": true,
+    "use_weighted_ce": true,
+    "use_amp": true,
+    "device_preference": "cuda",
+    "seed": 42,
+    "smoke_test": true,
+    "smoke_train_limit": 32,
+    "smoke_val_limit": 16,
+    "resume_from": null
+  },
+  "hyperparameters": {
+    "batch_size": 8,
+    "lr": 0.0003,
+    "encoder_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "epochs": 2,
+    "lambda_seg": 1.0,
+    "seg_loss_type": "bce_dice"
+  },
+  "results": {
+    "epochs_completed": 2,
+    "best_val_macro_f1": 0.0,
+    "final_val_acc": 0.0,
+    "device": "cuda",
+    "smoke_test": true
+  },
+  "duration_seconds": 61.219,
+  "checkpoint_refs": [
+    "checkpoints/model_training_20261209_145450_2eb1cd/best_checkpoint.pt",
+    "checkpoints/model_training_20261209_145450_2eb1cd/latest_checkpoint.pt"
+  ],
+  "hardware_info": {
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "system": "Linux",
+    "machine": "x86_64",
+    "python_version": "3.14.4",
+    "cpu_count_logical": 20,
+    "ram_total_gb": 7.6,
+    "ram_available_gb": 4.91,
+    "torch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu_name": "NVIDIA RTX A500 Laptop GPU",
+    "gpu_total_vram_mb": 4095
+  },
+  "dependency_versions": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "numpy": "2.5.4",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "sklearn": "1.9.1",
+    "PIL": "13.0.0",
+    "cv2": "5.1.0",
+    "albumentations": "2.0.8",
+    "imagehash": "4.3.2",
+    "fastapi": "0.166.0",
+    "pydantic": "2.14.4"
+  },
+  "error": null
+}

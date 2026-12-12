@@ -1,0 +1,64 @@
+{
+  "experiment_id": "dataset_splitting_20261209_141425_0fc956",
+  "stage": "dataset_splitting",
+  "timestamp": "2026-12-09T14:14:25.646332+00:00",
+  "status": "completed",
+  "dataset_version": "grouped_v1",
+  "model_architecture": "none",
+  "config": {
+    "grouped_manifest_path": "/mnt/d/MAJOR_PROJECT/data/manifests/final_grouped_manifest.csv",
+    "seed": 42,
+    "target_ratios": {
+      "train": 0.7,
+      "val": 0.1,
+      "test": 0.2
+    },
+    "force": false
+  },
+  "hyperparameters": {},
+  "results": {
+    "total_images": 7873,
+    "split_counts": {
+      "train": 5511,
+      "val": 787,
+      "test": 1575
+    },
+    "split_percentages": {
+      "train": 70.0,
+      "val": 10.0,
+      "test": 20.01
+    },
+    "zero_overlaps": true
+  },
+  "duration_seconds": 4.9093,
+  "checkpoint_refs": [],
+  "hardware_info": {
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "system": "Linux",
+    "machine": "x86_64",
+    "python_version": "3.14.4",
+    "cpu_count_logical": 20,
+    "ram_total_gb": 7.6,
+    "ram_available_gb": 6.63,
+    "torch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu_name": "NVIDIA RTX A500 Laptop GPU",
+    "gpu_total_vram_mb": 4095
+  },
+  "dependency_versions": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "numpy": "2.5.4",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "sklearn": "1.9.1",
+    "PIL": "13.0.0",
+    "cv2": "5.1.0",
+    "albumentations": "2.0.8",
+    "imagehash": "4.3.2",
+    "fastapi": "0.166.0",
+    "pydantic": "2.14.4"
+  },
+  "error": null
+}

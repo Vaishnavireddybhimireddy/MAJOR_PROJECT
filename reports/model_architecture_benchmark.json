@@ -1,0 +1,35 @@
+{
+  "efficientnet_b0": {
+    "label": "EfficientNet-B0 (Classification Baseline)",
+    "params": {
+      "total_params": 4019077,
+      "trainable_params": 4019077,
+      "frozen_params": 0
+    },
+    "cpu_fwd_bwd_bs8_ms": 2644.6,
+    "cuda_fwd_bwd_bs8_ms": 720.1,
+    "cuda_peak_vram_mb_bs8": 943.1
+  },
+  "efficientnet_b0_cbam": {
+    "label": "EfficientNet-B0 + CBAM (Attention Classification)",
+    "params": {
+      "total_params": 4226059,
+      "trainable_params": 4226059,
+      "frozen_params": 0
+    },
+    "cpu_fwd_bwd_bs8_ms": 561.2,
+    "cuda_fwd_bwd_bs8_ms": 740.1,
+    "cuda_peak_vram_mb_bs8": 995.7
+  },
+  "multitask_unet": {
+    "label": "EfficientNet-B0 + CBAM + Enhanced U-Net (Multi-Task)",
+    "params": {
+      "total_params": 8687520,
+      "trainable_params": 8687520,
+      "frozen_params": 0
+    },
+    "cpu_fwd_bwd_bs8_ms": 1308.1,
+    "cuda_fwd_bwd_bs8_ms": 1461.7,
+    "cuda_peak_vram_mb_bs8": 1550.8
+  }
+}

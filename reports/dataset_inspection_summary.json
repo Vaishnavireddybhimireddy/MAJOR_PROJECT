@@ -1,0 +1,227 @@
+{
+  "experiment_id": "dataset_inspection_20261209_135008_c0e696",
+  "dataset_dir": "/mnt/d/MAJOR_PROJECT/Datasets",
+  "expected_classes": [
+    "Brown Rust",
+    "Fusarium Head Blight",
+    "Healthy",
+    "Leaf Blight  Spot Blotch",
+    "Powdery Mildew",
+    "Septoria Leaf Blotch",
+    "Stem Rust",
+    "Wheat Blast",
+    "Yellow Rust"
+  ],
+  "detected_class_folders": [
+    "Brown Rust",
+    "Fusarium Head Blight",
+    "Healthy",
+    "Leaf Blight  Spot Blotch",
+    "Powdery Mildew",
+    "Septoria Leaf Blotch",
+    "Stem Rust",
+    "Wheat Blast",
+    "Yellow Rust"
+  ],
+  "detected_class_folder_count": 9,
+  "missing_class_folders": [],
+  "unexpected_class_folders": [],
+  "non_dir_top_files": [],
+  "nested_files_count": 0,
+  "total_files_scanned": 9690,
+  "valid_images_count": 9690,
+  "corrupted_files_count": 0,
+  "exif_warnings_count": 1,
+  "class_counts": {
+    "Brown Rust": 1426,
+    "Fusarium Head Blight": 911,
+    "Healthy": 1263,
+    "Leaf Blight  Spot Blotch": 1385,
+    "Powdery Mildew": 1342,
+    "Septoria Leaf Blotch": 1144,
+    "Stem Rust": 376,
+    "Wheat Blast": 400,
+    "Yellow Rust": 1443
+  },
+  "class_display_names": {
+    "Brown Rust": "Brown Rust",
+    "Fusarium Head Blight": "Fusarium Head Blight",
+    "Healthy": "Healthy",
+    "Leaf Blight  Spot Blotch": "Leaf Blight Spot Blotch",
+    "Powdery Mildew": "Powdery Mildew",
+    "Septoria Leaf Blotch": "Septoria Leaf Blotch",
+    "Stem Rust": "Stem Rust",
+    "Wheat Blast": "Wheat Blast",
+    "Yellow Rust": "Yellow Rust"
+  },
+  "corrupted_by_class": {},
+  "extension_counts": {
+    ".png": 7502,
+    ".jpg": 2106,
+    ".jfif": 79,
+    ".jpeg": 3
+  },
+  "color_mode_counts": {
+    "RGB": 8232,
+    "RGBA": 1452,
+    "P": 5,
+    "CMYK": 1
+  },
+  "exif_orientation_counts": {
+    "1": 8872,
+    "6": 707,
+    "8": 71,
+    "3": 30,
+    "0": 10
+  },
+  "dimension_stats": {
+    "width": {
+      "min": 36.0,
+      "p25": 256.0,
+      "median": 500.0,
+      "mean": 911.17,
+      "p75": 1080.0,
+      "max": 6016.0
+    },
+    "height": {
+      "min": 31.0,
+      "p25": 256.0,
+      "median": 407.5,
+      "mean": 873.23,
+      "p75": 1080.0,
+      "max": 6600.0
+    },
+    "aspect_ratio": {
+      "min": 0.0935,
+      "p25": 0.7503,
+      "median": 1.0,
+      "mean": 1.22,
+      "p75": 1.3575,
+      "max": 18.2289
+    },
+    "top_resolutions": [
+      {
+        "resolution": "256x256",
+        "count": 2756
+      },
+      {
+        "resolution": "1440x1080",
+        "count": 838
+      },
+      {
+        "resolution": "709x945",
+        "count": 503
+      },
+      {
+        "resolution": "709x471",
+        "count": 339
+      },
+      {
+        "resolution": "6000x4000",
+        "count": 277
+      },
+      {
+        "resolution": "738x491",
+        "count": 231
+      },
+      {
+        "resolution": "1080x1440",
+        "count": 213
+      },
+      {
+        "resolution": "567x756",
+        "count": 203
+      },
+      {
+        "resolution": "275x183",
+        "count": 115
+      },
+      {
+        "resolution": "259x194",
+        "count": 114
+      },
+      {
+        "resolution": "3264x1836",
+        "count": 77
+      },
+      {
+        "resolution": "2848x4272",
+        "count": 76
+      },
+      {
+        "resolution": "709x531",
+        "count": 61
+      },
+      {
+        "resolution": "4272x2848",
+        "count": 55
+      },
+      {
+        "resolution": "194x259",
+        "count": 43
+      }
+    ]
+  },
+  "sample_images_by_class": {
+    "Brown Rust": [
+      "Datasets/Brown Rust/00000609.jpg",
+      "Datasets/Brown Rust/00000612.jpg",
+      "Datasets/Brown Rust/00000623.jpg",
+      "Datasets/Brown Rust/00000630.jpg"
+    ],
+    "Fusarium Head Blight": [
+      "Datasets/Fusarium Head Blight/FusariumFootRot_1.jpg",
+      "Datasets/Fusarium Head Blight/FusariumFootRot_10.jpg",
+      "Datasets/Fusarium Head Blight/FusariumFootRot_100.jpg",
+      "Datasets/Fusarium Head Blight/FusariumFootRot_101.jpg"
+    ],
+    "Healthy": [
+      "Datasets/Healthy/00000001.jpg",
+      "Datasets/Healthy/00000007.jpg",
+      "Datasets/Healthy/00000010.jpg",
+      "Datasets/Healthy/00000011.jpg"
+    ],
+    "Leaf Blight  Spot Blotch": [
+      "Datasets/Leaf Blight  Spot Blotch/0.jpg",
+      "Datasets/Leaf Blight  Spot Blotch/00002950.jpg",
+      "Datasets/Leaf Blight  Spot Blotch/00002968.jpg",
+      "Datasets/Leaf Blight  Spot Blotch/00002974.jpg"
+    ],
+    "Powdery Mildew": [
+      "Datasets/Powdery Mildew/00001249.jpg",
+      "Datasets/Powdery Mildew/00001250.jpg",
+      "Datasets/Powdery Mildew/00001251.jpg",
+      "Datasets/Powdery Mildew/00001252.jpg"
+    ],
+    "Septoria Leaf Blotch": [
+      "Datasets/Septoria Leaf Blotch/septoria_0.png",
+      "Datasets/Septoria Leaf Blotch/septoria_1.png",
+      "Datasets/Septoria Leaf Blotch/septoria_10.png",
+      "Datasets/Septoria Leaf Blotch/septoria_100.png"
+    ],
+    "Stem Rust": [
+      "Datasets/Stem Rust/00LAS4.JPG",
+      "Datasets/Stem Rust/026AEH.JPG",
+      "Datasets/Stem Rust/04YCE2.JPG",
+      "Datasets/Stem Rust/05LO15.JPG"
+    ],
+    "Wheat Blast": [
+      "Datasets/Wheat Blast/WheatBlast_1.jpg",
+      "Datasets/Wheat Blast/WheatBlast_10.jpg",
+      "Datasets/Wheat Blast/WheatBlast_100.jpg",
+      "Datasets/Wheat Blast/WheatBlast_101.jpg"
+    ],
+    "Yellow Rust": [
+      "Datasets/Yellow Rust/Yellow_rust1052.jpg",
+      "Datasets/Yellow Rust/Yellow_rust1053.jpg",
+      "Datasets/Yellow Rust/Yellow_rust1054.jpg",
+      "Datasets/Yellow Rust/Yellow_rust1056.jpg"
+    ]
+  },
+  "artifacts": {
+    "original_manifest_csv": "data/manifests/original_image_manifest.csv",
+    "corrupted_images_csv": "reports/corrupted_images.csv",
+    "summary_json": "reports/dataset_inspection_summary.json",
+    "summary_md": "reports/dataset_inspection_report.md"
+  }
+}

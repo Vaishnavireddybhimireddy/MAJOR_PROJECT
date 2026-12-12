@@ -1,0 +1,201 @@
+{
+  "eval_id": "eval_20261209_155003_256c2d",
+  "experiment_id": "model_evaluation_20261209_154938_428912",
+  "timestamp": "2026-12-09T15:50:04.410665+00:00",
+  "checkpoint_path": "checkpoints/model_training_20261209_150605_22a878/best_checkpoint.pt",
+  "arch_key": "multitask_unet",
+  "split": "val",
+  "samples_evaluated": 787,
+  "device": "cuda",
+  "segmentation_supervised": false,
+  "model_params": {
+    "total_params": 8687520,
+    "trainable_params": 8687520,
+    "frozen_params": 0
+  },
+  "classification": {
+    "accuracy": 0.9263,
+    "macro_precision": 0.9013,
+    "macro_recall": 0.9347,
+    "macro_f1": 0.9144,
+    "weighted_f1": 0.9272,
+    "per_class": {
+      "Brown Rust": {
+        "display_name": "Brown Rust",
+        "precision": 0.9457,
+        "recall": 0.9385,
+        "f1": 0.9421,
+        "support": 130
+      },
+      "Fusarium Head Blight": {
+        "display_name": "Fusarium Head Blight",
+        "precision": 0.9545,
+        "recall": 0.9438,
+        "f1": 0.9492,
+        "support": 89
+      },
+      "Healthy": {
+        "display_name": "Healthy",
+        "precision": 0.9369,
+        "recall": 0.9043,
+        "f1": 0.9204,
+        "support": 115
+      },
+      "Leaf Blight  Spot Blotch": {
+        "display_name": "Leaf Blight Spot Blotch",
+        "precision": 0.9208,
+        "recall": 0.9208,
+        "f1": 0.9208,
+        "support": 101
+      },
+      "Powdery Mildew": {
+        "display_name": "Powdery Mildew",
+        "precision": 0.9897,
+        "recall": 0.8496,
+        "f1": 0.9143,
+        "support": 113
+      },
+      "Septoria Leaf Blotch": {
+        "display_name": "Septoria Leaf Blotch",
+        "precision": 0.7955,
+        "recall": 1.0,
+        "f1": 0.8861,
+        "support": 35
+      },
+      "Stem Rust": {
+        "display_name": "Stem Rust",
+        "precision": 0.6842,
+        "recall": 0.8966,
+        "f1": 0.7761,
+        "support": 29
+      },
+      "Wheat Blast": {
+        "display_name": "Wheat Blast",
+        "precision": 0.9394,
+        "recall": 1.0,
+        "f1": 0.9688,
+        "support": 31
+      },
+      "Yellow Rust": {
+        "display_name": "Yellow Rust",
+        "precision": 0.9452,
+        "recall": 0.9583,
+        "f1": 0.9517,
+        "support": 144
+      }
+    },
+    "confusion_matrix": [
+      [
+        122,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        84,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        104,
+        0,
+        0,
+        4,
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        93,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        4,
+        96,
+        3,
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        26,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        31,
+        0
+      ],
+      [
+        2,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        138
+      ]
+    ]
+  },
+  "segmentation": {
+    "evaluated_masks": 0,
+    "dice": null,
+    "iou": null,
+    "precision": null,
+    "recall": null,
+    "note": "Model was not trained with verified segmentation supervision."
+  },
+  "plots": {
+    "confusion_matrix": "/api/evaluation/artifacts/eval_20261209_155003_256c2d/confusion_matrix.png",
+    "per_class_f1": "/api/evaluation/artifacts/eval_20261209_155003_256c2d/per_class_f1.png"
+  }
+}

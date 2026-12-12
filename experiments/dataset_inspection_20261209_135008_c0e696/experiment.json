@@ -1,0 +1,61 @@
+{
+  "experiment_id": "dataset_inspection_20261209_135008_c0e696",
+  "stage": "dataset_inspection",
+  "timestamp": "2026-12-09T13:50:08.273099+00:00",
+  "status": "completed",
+  "dataset_version": "raw_v1",
+  "model_architecture": "none",
+  "config": {
+    "dataset_dir": "/mnt/d/MAJOR_PROJECT/Datasets",
+    "expected_classes": [
+      "Brown Rust",
+      "Fusarium Head Blight",
+      "Healthy",
+      "Leaf Blight  Spot Blotch",
+      "Powdery Mildew",
+      "Septoria Leaf Blotch",
+      "Stem Rust",
+      "Wheat Blast",
+      "Yellow Rust"
+    ]
+  },
+  "hyperparameters": {},
+  "results": {
+    "valid_images_count": 9690,
+    "corrupted_files_count": 0,
+    "detected_class_folder_count": 9,
+    "missing_class_folders": [],
+    "unexpected_class_folders": []
+  },
+  "duration_seconds": 890.4766,
+  "checkpoint_refs": [],
+  "hardware_info": {
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "system": "Linux",
+    "machine": "x86_64",
+    "python_version": "3.14.4",
+    "cpu_count_logical": 20,
+    "ram_total_gb": 7.6,
+    "ram_available_gb": 6.67,
+    "torch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu_name": "NVIDIA RTX A500 Laptop GPU",
+    "gpu_total_vram_mb": 4095
+  },
+  "dependency_versions": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "numpy": "2.5.4",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "sklearn": "1.9.1",
+    "PIL": "13.0.0",
+    "cv2": "5.1.0",
+    "albumentations": "2.0.8",
+    "imagehash": "4.3.2",
+    "fastapi": "0.166.0",
+    "pydantic": "2.14.4"
+  },
+  "error": null
+}

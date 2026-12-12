@@ -1,0 +1,17 @@
+{
+  "sample_count": 19,
+  "raw_mean_ms": 224.05,
+  "raw_max_ms": 488.08,
+  "cached_mean_ms": 4.23,
+  "cached_max_ms": 14.4,
+  "speedup_factor": 52.95,
+  "mean_cached_png_kb": 69.4,
+  "estimated_full_cache_mb_7873_imgs": 533.7,
+  "max_aspect_distortion_if_squashed": 2.39,
+  "output_shape": [
+    3,
+    256,
+    256
+  ],
+  "output_dtype": "torch.float32"
+}

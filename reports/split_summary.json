@@ -1,0 +1,125 @@
+{
+  "experiment_id": "dataset_splitting_20261209_141425_0fc956",
+  "seed": 42,
+  "target_ratios": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2
+  },
+  "total_images": 7873,
+  "total_groups": 7082,
+  "split_counts": {
+    "train": 5511,
+    "val": 787,
+    "test": 1575
+  },
+  "split_percentages": {
+    "train": 70.0,
+    "val": 10.0,
+    "test": 20.01
+  },
+  "split_group_counts": {
+    "train": 4958,
+    "val": 708,
+    "test": 1416
+  },
+  "class_split_distribution": {
+    "Brown Rust": {
+      "train": 913,
+      "val": 130,
+      "test": 261,
+      "total": 1304,
+      "train_pct": 70.02,
+      "val_pct": 9.97,
+      "test_pct": 20.02
+    },
+    "Fusarium Head Blight": {
+      "train": 626,
+      "val": 89,
+      "test": 178,
+      "total": 893,
+      "train_pct": 70.1,
+      "val_pct": 9.97,
+      "test_pct": 19.93
+    },
+    "Healthy": {
+      "train": 803,
+      "val": 115,
+      "test": 230,
+      "total": 1148,
+      "train_pct": 69.95,
+      "val_pct": 10.02,
+      "test_pct": 20.03
+    },
+    "Leaf Blight  Spot Blotch": {
+      "train": 706,
+      "val": 101,
+      "test": 202,
+      "total": 1009,
+      "train_pct": 69.97,
+      "val_pct": 10.01,
+      "test_pct": 20.02
+    },
+    "Powdery Mildew": {
+      "train": 790,
+      "val": 113,
+      "test": 225,
+      "total": 1128,
+      "train_pct": 70.04,
+      "val_pct": 10.02,
+      "test_pct": 19.95
+    },
+    "Septoria Leaf Blotch": {
+      "train": 244,
+      "val": 35,
+      "test": 70,
+      "total": 349,
+      "train_pct": 69.91,
+      "val_pct": 10.03,
+      "test_pct": 20.06
+    },
+    "Stem Rust": {
+      "train": 202,
+      "val": 29,
+      "test": 58,
+      "total": 289,
+      "train_pct": 69.9,
+      "val_pct": 10.03,
+      "test_pct": 20.07
+    },
+    "Wheat Blast": {
+      "train": 217,
+      "val": 31,
+      "test": 62,
+      "total": 310,
+      "train_pct": 70.0,
+      "val_pct": 10.0,
+      "test_pct": 20.0
+    },
+    "Yellow Rust": {
+      "train": 1010,
+      "val": 144,
+      "test": 289,
+      "total": 1443,
+      "train_pct": 69.99,
+      "val_pct": 9.98,
+      "test_pct": 20.03
+    }
+  },
+  "integrity": {
+    "row_count_matches_input": true,
+    "zero_overlaps": true,
+    "overlap_counts": {
+      "image_id": 0,
+      "rel_path": 0,
+      "sha256": 0,
+      "group_id": 0
+    }
+  },
+  "artifacts": {
+    "train_manifest": "data/manifests/train_manifest.csv",
+    "val_manifest": "data/manifests/val_manifest.csv",
+    "test_manifest": "data/manifests/test_manifest.csv",
+    "split_manifest": "data/manifests/split_manifest.csv"
+  }
+}

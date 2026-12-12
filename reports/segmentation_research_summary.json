@@ -1,0 +1,29 @@
+{
+  "experiment_id": "segmentation_research_20261209_143342_2dba5b",
+  "total_sampled": 180,
+  "samples_per_class_target": 20,
+  "classes_covered": 9,
+  "verified_count": 0,
+  "unverified_generated_count": 180,
+  "rejected_count": 0,
+  "algorithm_summary": {
+    "hsv_lab_color_texture": {
+      "mean_execution_ms": 1.98,
+      "mean_foreground_pct": 34.45
+    },
+    "otsu_morphology": {
+      "mean_execution_ms": 1.15,
+      "mean_foreground_pct": 29.05
+    },
+    "grabcut": {
+      "mean_execution_ms": 123.89,
+      "mean_foreground_pct": 61.76
+    }
+  },
+  "healthy_mean_fg_pct_unverified": 22.94,
+  "diseased_mean_fg_pct_unverified": 35.88,
+  "artifacts": {
+    "mask_manifest_csv": "data/segmentation_masks/mask_manifest.csv",
+    "methodology_md": "reports/segmentation_methodology.md"
+  }
+}
